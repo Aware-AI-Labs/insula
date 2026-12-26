@@ -13,3 +13,6 @@ eval/
 .vercel/
 MORNING.md
 dist/
+heldout.json
+results/phase2-*
+phase2.lock

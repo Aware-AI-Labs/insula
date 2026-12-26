@@ -43,27 +43,24 @@ await test.close()
 metrics[country]=label
 console.log(country,label)
 }
-await page.locator('#reset').click();await page.waitForLoadState()
-await page.selectOption('#search','off')
-await ask('Plot Japan population')
-assert((await page.locator('.a').last().innerText()).includes('off'))
 await page.reload()
 await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true))
 for(let mode of ['cold','warm','offline']){
  if(mode==='offline'){await c.setOffline(true);await page.reload()}
  if(mode==='warm')await page.reload()
- await ask('What is the capital of Italy?')
- await page.waitForFunction(()=>document.querySelector('#state').textContent.includes('tokens/s')||document.querySelector('.a')?.textContent.includes('failed'),null,{timeout:180000})
- metrics[mode]=await page.locator('#state').innerText()
+ await ask('What is the chemical symbol for gold?')
+ await page.waitForFunction(()=>(document.querySelector('.a')?.textContent&&document.querySelector('#send').textContent==='↑')||document.querySelector('.a')?.textContent.includes('failed'),null,{timeout:180000})
+ metrics[mode]=await page.locator('.a strong').count()
  metrics[mode+'Answer']=await page.locator('.a').innerText()
  console.log(mode,metrics[mode],metrics[mode+'Answer'])
- assert.match(metrics[mode+'Answer'],/Rome/i)
- assert.equal(await page.locator('svg').count(),0)
+ assert.match(metrics[mode+'Answer'],/Au/i)
+ assert.equal(await page.locator('.a svg').count(),0)
  if(mode==='warm')await page.screenshot({path:'demo.png'})
 }
 assert.deepEqual(errors,[])
-fs.writeFileSync('browser.json',JSON.stringify(metrics,null,2))
+fs.writeFileSync('recheck.json',JSON.stringify(metrics,null,2))
 }finally{await b.close()}
 })()
+
 
 

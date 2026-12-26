@@ -19,11 +19,11 @@ onmessage=async({data:{messages,forceCPU,route}})=>{
  }
  const ready=performance.now()
  postMessage({status:device+' · generating'})
- const input=messages.slice(-5).map(m=>({...m,content:m.content.slice(-800)}))
- while(input.length>1&&pipe.tokenizer.apply_chat_template(input,{tokenize:true}).length>1024)input.splice(0,2)
+ const input=messages.slice(-9).map(m=>({...m,content:m.content.slice(-3200)}))
+ while(input.length>1&&pipe.tokenizer.apply_chat_template(input,{tokenize:true}).length>3072)input.splice(0,2)
  let count=0,first
  const streamer=new TextStreamer(pipe.tokenizer,{skip_prompt:true,skip_special_tokens:true,token_callback_function:()=>{count++;first??=performance.now()},callback_function:chunk=>postMessage({chunk})})
- const result=await pipe(input,{max_new_tokens:route?5:128,do_sample:false,streamer})
+ const result=await pipe(input,{max_new_tokens:route?5:768,do_sample:false,streamer})
  const end=performance.now()
  postMessage({done:result[0].generated_text.at(-1).content,device,load:ready-start,first:(first||end)-start,tps:count*1000/(end-ready),count})
  }catch(e){postMessage({error:e.message,device})}
@@ -44,17 +44,18 @@ const net=self.fetch.bind(self); self.fetch=env.fetch=async(url,opts)=>{
  let r=await net(key,opts);if(r.ok&&key.endsWith('.json')){const bytes=await r.arrayBuffer();JSON.parse(new TextDecoder().decode(bytes));r=new Response(bytes,{headers:{'Content-Type':'application/json','Content-Length':String(bytes.byteLength)}})}
   if(r.ok&&key.endsWith('.onnx_data')){
  let total=device==='wasm'?481030144:254965760,seen=0,last=0
- const reader=r.clone().body.getReader()
+ const reader=r.body.getReader();const buffer=new Uint8Array(total)
  while(true){
  const {value,done}=await reader.read()
  if(done)break
- seen+=value.length
+ buffer.set(value,seen);seen+=value.length
  if(seen-last>2000000){last=seen;postMessage({status:'Downloading '+Math.round(seen/1e6)+' / '+Math.round(total/1e6)+' MB'})}
  }
- if(seen!==total)throw Error('Incomplete model download')
+ if(seen!==total)throw Error('Incomplete model download');r=new Response(buffer,{headers:{'Content-Length':String(total)}})
  }
- if(cache&&(r.ok||r.status===404))await cache.put(key,r.clone()).catch(()=>postMessage({status:'Not enough storage for offline use'}))
+ if(cache&&(r.ok||r.status===404))cache.put(key,r.clone()).catch(()=>postMessage({status:'Not enough storage for offline use'}))
  return r
 }
+
 
 
