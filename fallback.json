@@ -1,0 +1,14 @@
+{
+  "cpu": "Intel(R) Core(TM) i9-10900K CPU @ 3.70GHz",
+  "browser": "159.0.4402.78",
+  "viewport": "390x844 simulation",
+  "url": "http://127.0.0.1:8793/?cpu",
+  "Japan": "2024 · 123,975,371 people · 3y mean 124,539,003.33",
+  "Portugal": "2021 · 64.91 % of output · 4y mean 57.54",
+  "cold": "wasm · 33154 ms to first token · 1.3 tokens/s",
+  "coldAnswer": "The capital of Italy is Rome.",
+  "warm": "wasm · 3076 ms to first token · 1.3 tokens/s",
+  "warmAnswer": "The capital of Italy is Rome.",
+  "offline": "wasm · 2512 ms to first token · 1.3 tokens/s",
+  "offlineAnswer": "The capital of Italy is Rome."
+}

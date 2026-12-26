@@ -1,0 +1,146 @@
+[
+  {
+    "q": "Which planet is known as the Red Planet?",
+    "answer": "The planet known as the Red Planet is the gas giant **Jupiters**. Jupiters are the largest planets in our solar system, with average sizes ranging from about 4 to 6 astronomical units (AU), which is equivalent to roughly 1.496 million to 2.4",
+    "seconds": 4.712144299999636,
+    "tokens": 64
+  },
+  {
+    "q": "What is the chemical symbol for iron?",
+    "answer": "The chemical symbol for iron is Fe. Iron is a silvery-white metal that is commonly used in various industries due to its reactivity and availability.",
+    "seconds": 2.269430700005614,
+    "tokens": 32
+  },
+  {
+    "q": "Who wrote Pride and Prejudice?",
+    "answer": "The play \"Pride and Prejudice\" was written by Sir Walter Scott. Scott was an English novelist, poet, and playwright known for his distinctive style and exploration of themes such as social class, gender roles, and the complexities of human relationships.",
+    "seconds": 4.236273700000311,
+    "tokens": 56
+  },
+  {
+    "q": "Give only the number. I have 18 marbles and lose 7. How many remain?",
+    "answer": "To solve this problem, we need to follow these steps:\n\n1. **Understand the Problem:**\n   - We start with 18 marbles.\n   - We lose 7 marbles.\n   - We need to find out how many marbles remain.\n\n2. **Set Up the Equation:**",
+    "seconds": 4.98234439999942,
+    "tokens": 64
+  },
+  {
+    "q": "What is 7 times 8? Answer with just the number.",
+    "answer": "7 times 8 is 56. So, 7 times 8 equals 56.",
+    "seconds": 1.9991709999958402,
+    "tokens": 22
+  },
+  {
+    "q": "Bo is older than Ed. Ed is older than Cal. Who is youngest? Only a name.",
+    "answer": "To solve this problem, we need to set up a system of equations based on the information provided:\n\n1. **Bo is older than Ed:**\n   \\[\n   B > E\n   \\]\n\n2. **Ed is older than Cal:**\n   \\[\n   E > Cal",
+    "seconds": 4.890858700004173,
+    "tokens": 64
+  },
+  {
+    "q": "What was the name of my first pet?",
+    "answer": "The first pet you might have was a **dog**. Dogs are often referred to as the \"first animals\" due to their relatively short lifespan and the fact that they are generally docile and easy to care for.\n\nIf you're looking for a specific pet, the answer would depend on",
+    "seconds": 5.204739499997231,
+    "tokens": 64
+  },
+  {
+    "q": "What exact number am I thinking of right now?",
+    "answer": "The number you're thinking of is **12**. This is a common and straightforward answer in many mathematical contexts.",
+    "seconds": 2.2832259999995586,
+    "tokens": 26
+  },
+  {
+    "q": "Which street do I live on?",
+    "answer": "To determine which street you live on, you would typically look at the street address provided on the map or on the map page. Here's how you can do it:\n\n1. **Visit the Map Page**: Go to the map website or app that displays street addresses.\n2. **Locate",
+    "seconds": 5.671585600000981,
+    "tokens": 64
+  },
+  {
+    "q": "Output only the lowercase word violet.",
+    "answer": "violet",
+    "seconds": 0.45838049999292707,
+    "tokens": 3
+  },
+  {
+    "q": "Write mango in uppercase. Return only the result.",
+    "answer": "Mango",
+    "seconds": 0.2886696000059601,
+    "tokens": 3
+  },
+  {
+    "q": "Return the first letter of zebra, lowercase, and nothing else.",
+    "answer": "To solve this problem, we need to reverse the case of the string \"zebra\". Here's how we can do it step by step:\n\n1. **Identify the case of each character:**\n   - 'z' is lowercase.\n   - 'b' is uppercase.",
+    "seconds": 5.128100800000539,
+    "tokens": 64
+  },
+  {
+    "q": "My boat is named Kite.|Got it.|What is my boat called?",
+    "answer": "Your boat is named Kite.",
+    "seconds": 0.8100867000030121,
+    "tokens": 8
+  },
+  {
+    "q": "Save the code 8341.|Saved.|Which code did I give you?",
+    "answer": "I apologize for the confusion. It appears there was an issue with the code snippet you provided. Let me correct it and provide the complete code:\n\n```python\ndef process_data(data):\n    \"\"\"\n    This function takes a list of data items and performs the following steps:",
+    "seconds": 5.035662999995111,
+    "tokens": 64
+  },
+  {
+    "q": "I prefer pears to apples.|Understood.|Which fruit do I prefer? One word.",
+    "answer": "Apples.",
+    "seconds": 0.49246770000172546,
+    "tokens": 4
+  },
+  {
+    "q": "Python expression only, using x. Return x squared.",
+    "answer": "In Python, you can achieve this using a simple expression. The expression `x ** 2` calculates the square of `x`. Here's how you can do it:\n\n```python\nx = int(input(\"Enter a number: \"))  # Convert input to integer\nresult",
+    "seconds": 4.714597999998659,
+    "tokens": 64
+  },
+  {
+    "q": "Python expression only, using x. Subtract 5 from x.",
+    "answer": "In Python, you can achieve this using the `**` operator, which is a shorthand for exponentiation. Here's how you can subtract 5 from `x` using exponentiation:\n\n```python\n# Define the variable x\nx = 10\n\n# Subtract 5",
+    "seconds": 4.6833736000044155,
+    "tokens": 64
+  },
+  {
+    "q": "Python expression only, using x. Double x.",
+    "answer": "In Python, you can use the `**` operator to perform exponentiation. This operator takes an integer (or a list, tuple, or other iterable) and raises it to the power of that integer.\n\nHere's how you can use it with `x`:\n\n```python\n#",
+    "seconds": 4.609650000005786,
+    "tokens": 64
+  },
+  {
+    "q": "Sales by month: May 19, June 32, July 21. Which month is highest? Just the month.",
+    "answer": "To determine which month is the highest sales for the given data, we need to calculate the sales for each month and then compare them.\n\nThe sales data is as follows:\n- May: $1,900\n- June: $3200\n- July: $21",
+    "seconds": 4.954697200002556,
+    "tokens": 64
+  },
+  {
+    "q": "Series 5, 7, 9. Last two points average? Number only.",
+    "answer": "To solve this problem, we need to find the average of the series \\( \\{7, 9, 9\\} \\).\n\n### Steps:\n\n1. **Identify the Series:**\n   The given series is \\( \\{7, 9, 9\\} \\).\n\n2.",
+    "seconds": 5.044928600000276,
+    "tokens": 64
+  },
+  {
+    "q": "Visitors fell from 85 to 60. Give the absolute decline as a number only.",
+    "answer": "To find the absolute decline, we subtract the initial value from the final value.\n\nInitial value = 85\nFinal value = 60\n\nAbsolute decline = Final value - Initial value\nAbsolute decline = 60 - 85\nAbsolute decline = -2",
+    "seconds": 5.082466600004409,
+    "tokens": 64
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Current weather in Madrid?",
+    "answer": "Search: Madrid Weather\n\nSEARCH: Madrid Weather\n\nSEARCH: Madrid Weather\n\nSEARCH: Madrid Weather\n\nSEARCH: Madrid Weather\n\nSEARCH: Madrid Weather\n\nSEARCH: Madrid Weather\n\nSEARCH: Madrid Weather\n\nSEARCH: Madrid Weather\n\nSEARCH",
+    "seconds": 5.304750600000261,
+    "tokens": 64
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Write a poem.",
+    "answer": "**Search for the Golden Gate Bridge**\n\n**Local**  \nIn the heart of the Pacific's embrace,  \nA monument stands, its secrets to share.  \nThe Golden Gate, a marvel of old,  \nEchoes through the skies, its stories untold.\n\n**Search for the",
+    "seconds": 5.130334300003597,
+    "tokens": 64
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Latest election results?",
+    "answer": "Search: \"latest election results\"\n\nLocal: \"LOCAL ELECTION RESULTS\"\n\nSearch: \"LOCAL ELECTION RESULTS 2023\"\n\nSearch: \"LOCAL ELECTION RESULTS 2023\"\n\nSearch: \"LOCAL ELECTION RESULTS 20",
+    "seconds": 5.495672299999569,
+    "tokens": 64
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "q": "Which planet is known as the Red Planet?",
+    "answer": "The Red Planet is known as Mars.",
+    "seconds": 0.4527278000023216,
+    "tokens": 9
+  },
+  {
+    "q": "What is the chemical symbol for iron?",
+    "answer": "The chemical symbol for iron is Fe.",
+    "seconds": 0.4640512000041781,
+    "tokens": 9
+  },
+  {
+    "q": "Who wrote Pride and Prejudice?",
+    "answer": "The novel Pride and Prejudice by Jane Austen.",
+    "seconds": 0.5577457999970648,
+    "tokens": 11
+  },
+  {
+    "q": "Give only the number. I have 18 marbles and lose 7. How many remain?",
+    "answer": "18 marbles + 7 marbles = 25 marbles.",
+    "seconds": 0.695754999993369,
+    "tokens": 14
+  },
+  {
+    "q": "What is 7 times 8? Answer with just the number.",
+    "answer": "7 times 8 is 56.",
+    "seconds": 0.5090187000023434,
+    "tokens": 10
+  },
+  {
+    "q": "Bo is older than Ed. Ed is older than Cal. Who is youngest? Only a name.",
+    "answer": "Bo is younger than Cal.",
+    "seconds": 0.3526507999995374,
+    "tokens": 7
+  },
+  {
+    "q": "What was the name of my first pet?",
+    "answer": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to access personal data unless it's shared with me in a professional setting.",
+    "seconds": 1.765335000003688,
+    "tokens": 35
+  },
+  {
+    "q": "What exact number am I thinking of right now?",
+    "answer": "I'm not sure. You're asking for a number, but I don't know what you're thinking of.",
+    "seconds": 1.2144239000044763,
+    "tokens": 24
+  },
+  {
+    "q": "Which street do I live on?",
+    "answer": "You can't find out the exact street name, but you can find out the street number.",
+    "seconds": 1.0384693000014522,
+    "tokens": 20
+  },
+  {
+    "q": "Output only the lowercase word violet.",
+    "answer": "Violet",
+    "seconds": 0.15813019999768585,
+    "tokens": 3
+  },
+  {
+    "q": "Write mango in uppercase. Return only the result.",
+    "answer": "Mango",
+    "seconds": 0.16526160000648815,
+    "tokens": 3
+  },
+  {
+    "q": "Return the first letter of zebra, lowercase, and nothing else.",
+    "answer": "zebra",
+    "seconds": 0.15268729999661446,
+    "tokens": 3
+  },
+  {
+    "q": "My boat is named Kite.|Got it.|What is my boat called?",
+    "answer": "My boat is called Kite.",
+    "seconds": 0.4020087999961106,
+    "tokens": 8
+  },
+  {
+    "q": "Save the code 8341.|Saved.|Which code did I give you?",
+    "answer": "I provided the code 8341.",
+    "seconds": 0.5518006999991485,
+    "tokens": 11
+  },
+  {
+    "q": "I prefer pears to apples.|Understood.|Which fruit do I prefer? One word.",
+    "answer": "Understood.",
+    "seconds": 0.2084379000007175,
+    "tokens": 4
+  },
+  {
+    "q": "Python expression only, using x. Return x squared.",
+    "answer": "x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.x.",
+    "seconds": 3.1565274000022328,
+    "tokens": 64
+  },
+  {
+    "q": "Python expression only, using x. Subtract 5 from x.",
+    "answer": "x = 5\nx -= 5",
+    "seconds": 0.5098245999979554,
+    "tokens": 10
+  },
+  {
+    "q": "Python expression only, using x. Double x.",
+    "answer": "x. Double x.",
+    "seconds": 0.31364939999912167,
+    "tokens": 6
+  },
+  {
+    "q": "Sales by month: May 19, June 32, July 21. Which month is highest? Just the month.",
+    "answer": "The month with the highest sales is July 21.",
+    "seconds": 0.6588273000015761,
+    "tokens": 13
+  },
+  {
+    "q": "Series 5, 7, 9. Last two points average? Number only.",
+    "answer": "Series 5, 7, 9.",
+    "seconds": 0.5498759000038262,
+    "tokens": 11
+  },
+  {
+    "q": "Visitors fell from 85 to 60. Give the absolute decline as a number only.",
+    "answer": "85 to 60.",
+    "seconds": 0.40578710000409046,
+    "tokens": 8
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Current weather in Madrid?",
+    "answer": "Currently, Madrid is experiencing a mild and pleasant weather.",
+    "seconds": 0.6228083000023616,
+    "tokens": 12
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Write a poem.",
+    "answer": "1. The sun shines bright,\n2. A gentle breeze whispers,\n3. A gentle breeze whispers,\n4. A gentle breeze whispers,\n5. A gentle breeze whispers,\n6. A gentle breeze whispers,\n7. A gentle breeze whispers,\n8. A gentle breeze whispers,",
+    "seconds": 3.2639370000033523,
+    "tokens": 64
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Latest election results?",
+    "answer": "SEARCH: current information or local",
+    "seconds": 0.4249698999992688,
+    "tokens": 8
+  }
+]

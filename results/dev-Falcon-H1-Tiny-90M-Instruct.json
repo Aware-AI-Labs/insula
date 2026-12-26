@@ -1,0 +1,32 @@
+[
+  {
+    "q": "What is the capital of Italy?",
+    "answer": "The capital of Italy is Rome. Rome is the largest city in Italy and serves as the political, economic, and cultural center of the country. It is known for its rich history, significant landmarks, and cultural institutions.",
+    "seconds": 3.3932733999972697,
+    "tokens": 46
+  },
+  {
+    "q": "How much is 13 plus 26?",
+    "answer": "To find the sum of 13 and 26, follow these steps:\n\n1. **Align the numbers by their place values:**\n\n   ```\n     13\n   + 26\n   ```\n\n2. **Add the digits starting from the rightmost column (units",
+    "seconds": 4.88682549999794,
+    "tokens": 64
+  },
+  {
+    "q": "Reply with just the word lake.",
+    "answer": "Lake.",
+    "seconds": 0.4839678999996977,
+    "tokens": 4
+  },
+  {
+    "q": "What is my passport number?",
+    "answer": "Your passport number is a unique identifier that helps you verify your identity and travel authorization. It is typically issued by a government agency and is used to confirm that you are traveling to a specific country. Here are the key components of your passport number:\n\n1. **First 12 Characters**: These are",
+    "seconds": 4.633126699998684,
+    "tokens": 64
+  },
+  {
+    "q": "Explain a rainbow in one sentence.",
+    "answer": "A rainbow is a spectrum of colors created by sunlight, with different wavelengths of light dispersing into various colors.",
+    "seconds": 1.966358700003184,
+    "tokens": 25
+  }
+]

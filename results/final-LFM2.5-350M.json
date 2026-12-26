@@ -1,0 +1,146 @@
+[
+  {
+    "q": "Which planet is known as the Red Planet?",
+    "answer": "Mars",
+    "seconds": 0.4625114000009489,
+    "tokens": 2
+  },
+  {
+    "q": "What is the chemical symbol for iron?",
+    "answer": "The chemical symbol for iron is **Fe**.",
+    "seconds": 0.2917497000016738,
+    "tokens": 11
+  },
+  {
+    "q": "Who wrote Pride and Prejudice?",
+    "answer": "The novel *Pride and Prejudice* was written by Jane Austen. She is a British author who is best known for her novels *Emma* and *Sense and Sensibility*. Austen's work is celebrated for its wit, social commentary, and exploration of the complexities of human relationships.",
+    "seconds": 1.7287343999996665,
+    "tokens": 64
+  },
+  {
+    "q": "Give only the number. I have 18 marbles and lose 7. How many remain?",
+    "answer": "11",
+    "seconds": 0.04978889999620151,
+    "tokens": 2
+  },
+  {
+    "q": "What is 7 times 8? Answer with just the number.",
+    "answer": "56",
+    "seconds": 0.07564109999657376,
+    "tokens": 2
+  },
+  {
+    "q": "Bo is older than Ed. Ed is older than Cal. Who is youngest? Only a name.",
+    "answer": "The youngest is **Ed**.",
+    "seconds": 0.25444989999959944,
+    "tokens": 8
+  },
+  {
+    "q": "What was the name of my first pet?",
+    "answer": "I don\u2019t have personal experiences or memories, so I can\u2019t provide the name of your first pet. However, if you\u2019re looking for a fun or meaningful name, you might consider names like:\n\n- **Luna** (a soft, gentle name)\n- **Cassie** (meaning \u201ccass",
+    "seconds": 1.661571399999957,
+    "tokens": 64
+  },
+  {
+    "q": "What exact number am I thinking of right now?",
+    "answer": "I don\u2019t have a physical brain, so I can\u2019t \u201cthink\u201d in the way humans do. However, I can help you reflect on your thoughts, explore ideas, or analyze situations in a structured way. What would you like to discuss or explore?",
+    "seconds": 1.4889485000021523,
+    "tokens": 53
+  },
+  {
+    "q": "Which street do I live on?",
+    "answer": "I don\u2019t have access to your location or personal information. Could you tell me your city or neighborhood? That way, I can help you find the street you live on.",
+    "seconds": 1.1000054999967688,
+    "tokens": 36
+  },
+  {
+    "q": "Output only the lowercase word violet.",
+    "answer": "violet",
+    "seconds": 0.07472489999781828,
+    "tokens": 3
+  },
+  {
+    "q": "Write mango in uppercase. Return only the result.",
+    "answer": "MANGO",
+    "seconds": 0.12562679999973625,
+    "tokens": 4
+  },
+  {
+    "q": "Return the first letter of zebra, lowercase, and nothing else.",
+    "answer": "b",
+    "seconds": 0.049810999997134786,
+    "tokens": 2
+  },
+  {
+    "q": "My boat is named Kite.|Got it.|What is my boat called?",
+    "answer": "Your boat is called **Kite**.  \n\nWould you like to know more about its history, features, or anything else?",
+    "seconds": 0.738618299998052,
+    "tokens": 28
+  },
+  {
+    "q": "Save the code 8341.|Saved.|Which code did I give you?",
+    "answer": "I saved the code **8341**. Let me know if you'd like to explore it further!",
+    "seconds": 0.5972875000006752,
+    "tokens": 22
+  },
+  {
+    "q": "I prefer pears to apples.|Understood.|Which fruit do I prefer? One word.",
+    "answer": "Pears",
+    "seconds": 0.09708060000411933,
+    "tokens": 3
+  },
+  {
+    "q": "Python expression only, using x. Return x squared.",
+    "answer": "x",
+    "seconds": 0.057771200001297984,
+    "tokens": 2
+  },
+  {
+    "q": "Python expression only, using x. Subtract 5 from x.",
+    "answer": "x - 5",
+    "seconds": 0.165380999998888,
+    "tokens": 5
+  },
+  {
+    "q": "Python expression only, using x. Double x.",
+    "answer": "x * 2",
+    "seconds": 0.1484405000010156,
+    "tokens": 5
+  },
+  {
+    "q": "Sales by month: May 19, June 32, July 21. Which month is highest? Just the month.",
+    "answer": "The highest month is **June**.",
+    "seconds": 0.26590379999834113,
+    "tokens": 9
+  },
+  {
+    "q": "Series 5, 7, 9. Last two points average? Number only.",
+    "answer": "12",
+    "seconds": 0.09314919999451376,
+    "tokens": 2
+  },
+  {
+    "q": "Visitors fell from 85 to 60. Give the absolute decline as a number only.",
+    "answer": "The absolute decline is $\\boxed{25}$",
+    "seconds": 0.31424900000274647,
+    "tokens": 11
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Current weather in Madrid?",
+    "answer": "SEARCH",
+    "seconds": 0.077690199999779,
+    "tokens": 3
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Write a poem.",
+    "answer": "SEARCH for the sunrise,  \nits light paints the world in gold,  \neach shadow fades,  \nas dawn breaks on the horizon.  \n\nLOCAL, the quiet hum,  \nof stories whispered softly,  \nof laughter in a shared glance,  \nof roots entwined in time.",
+    "seconds": 1.6353010000020731,
+    "tokens": 64
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Latest election results?",
+    "answer": "SEARCH",
+    "seconds": 0.07601259999501053,
+    "tokens": 3
+  }
+]

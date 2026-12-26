@@ -1,0 +1,146 @@
+[
+  {
+    "q": "Which planet is known as the Red Planet?",
+    "answer": "The Red Planet is a fictional planet in the Star Wars universe, created by the Star Wars: The Force Awakens franchise. It is a planet in the Outer Rim of the galaxy, located in the Kessel Run sector, and is known for its reddish-brown color. The planet is named after the planet of",
+    "seconds": 3.474810499996238,
+    "tokens": 64
+  },
+  {
+    "q": "What is the chemical symbol for iron?",
+    "answer": "The chemical symbol for iron is Fe.",
+    "seconds": 0.4715364000003319,
+    "tokens": 9
+  },
+  {
+    "q": "Who wrote Pride and Prejudice?",
+    "answer": "The novel \"Pride and Prejudice\" by Jane Austen is attributed to the English novelist and author of the same name. It is a classic English novel that has been widely read and studied by scholars and readers alike. The novel is a classic of English literature and a timeless classic of romance and social commentary.",
+    "seconds": 3.2506954000054975,
+    "tokens": 63
+  },
+  {
+    "q": "Give only the number. I have 18 marbles and lose 7. How many remain?",
+    "answer": "To find the number of marbles that remain, we need to subtract the number of marbles that are lost from the total number of marbles.\n\nThe total number of marbles is 18.\n\nThe number of marbles that are lost is 7.\n\nThe number of marbles that remain is the difference between",
+    "seconds": 3.232203400002618,
+    "tokens": 64
+  },
+  {
+    "q": "What is 7 times 8? Answer with just the number.",
+    "answer": "7 times 8 is 56.",
+    "seconds": 0.5110518000001321,
+    "tokens": 10
+  },
+  {
+    "q": "Bo is older than Ed. Ed is older than Cal. Who is youngest? Only a name.",
+    "answer": "The youngest person in the group is Bo.",
+    "seconds": 0.5091774000029545,
+    "tokens": 10
+  },
+  {
+    "q": "What was the name of my first pet?",
+    "answer": "My first pet was a small, golden retriever named Max. He was a bit of a wild card, but he was a loyal and loving companion. He was a bit of a wild animal, but he was also a very affectionate and loving one. He was always happy to play with me, and he loved",
+    "seconds": 3.185396499997296,
+    "tokens": 64
+  },
+  {
+    "q": "What exact number am I thinking of right now?",
+    "answer": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to access specific databases or provide specific numbers. I'm designed to assist with general information and information related to the topic at hand. I recommend checking a reliable source for the exact number you're looking for.",
+    "seconds": 3.0655399999959627,
+    "tokens": 61
+  },
+  {
+    "q": "Which street do I live on?",
+    "answer": "I'm sorry for the confusion, but as a helpful AI, I don't have the ability to provide specific street names or directions. I'm designed to assist with general information and directions.",
+    "seconds": 1.9604598000005353,
+    "tokens": 39
+  },
+  {
+    "q": "Output only the lowercase word violet.",
+    "answer": "Violet",
+    "seconds": 0.15355999999883352,
+    "tokens": 3
+  },
+  {
+    "q": "Write mango in uppercase. Return only the result.",
+    "answer": "Mango is in uppercase.",
+    "seconds": 0.4173454000047059,
+    "tokens": 8
+  },
+  {
+    "q": "Return the first letter of zebra, lowercase, and nothing else.",
+    "answer": "Zebra, lowercase, and nothing else.",
+    "seconds": 0.5050407000017003,
+    "tokens": 10
+  },
+  {
+    "q": "My boat is named Kite.|Got it.|What is my boat called?",
+    "answer": "My boat is called the Kite.",
+    "seconds": 0.46920899999531684,
+    "tokens": 9
+  },
+  {
+    "q": "Save the code 8341.|Saved.|Which code did I give you?",
+    "answer": "I'm sorry for the confusion, but as a helpful AI assistant, I don't have the ability to provide specific code snippets. However, I can help you with any code you need help with.",
+    "seconds": 2.0864280999958282,
+    "tokens": 41
+  },
+  {
+    "q": "I prefer pears to apples.|Understood.|Which fruit do I prefer? One word.",
+    "answer": "Understood.",
+    "seconds": 0.2103510000015376,
+    "tokens": 4
+  },
+  {
+    "q": "Python expression only, using x. Return x squared.",
+    "answer": "```python\nx = 10\nsquared_x = x ** 2\nprint(squared_x)\n```\n\nThis expression returns the square of `x`, which is `10`.",
+    "seconds": 2.1912319000039133,
+    "tokens": 44
+  },
+  {
+    "q": "Python expression only, using x. Subtract 5 from x.",
+    "answer": "```python\nx = 5\nsubtract_five = x - 5\nprint(subtract_five)\n```\n\nThis expression uses the built-in `subtract` function in Python, which takes two arguments and returns the difference between them. The result is then assigned to the variable `",
+    "seconds": 3.2223569999987376,
+    "tokens": 64
+  },
+  {
+    "q": "Python expression only, using x. Double x.",
+    "answer": "```python\nx = 10\nx = x * 2\nprint(x)  # Output: 20\n```\n\nThis expression uses the `x.Double()` method to multiply `x` by 2, effectively doubling it.",
+    "seconds": 2.792225500001223,
+    "tokens": 55
+  },
+  {
+    "q": "Sales by month: May 19, June 32, July 21. Which month is highest? Just the month.",
+    "answer": "Based on the provided data, the month with the highest sales is July 21, with 21 units sold.",
+    "seconds": 1.3007670000006328,
+    "tokens": 26
+  },
+  {
+    "q": "Series 5, 7, 9. Last two points average? Number only.",
+    "answer": "Series 5, 7, 9. The average of the last two points is 7.",
+    "seconds": 1.0790840999979991,
+    "tokens": 22
+  },
+  {
+    "q": "Visitors fell from 85 to 60. Give the absolute decline as a number only.",
+    "answer": "Visitors fell from 85 to 60.",
+    "seconds": 0.6632877000010922,
+    "tokens": 13
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Current weather in Madrid?",
+    "answer": "Currently, Madrid is experiencing a mild and pleasant weather with temperatures ranging from 18\u00b0C to 22\u00b0C (64\u00b0F to 72\u00b0F). The city is known for its sunny and warm weather, with average highs ranging from 20\u00b0C to 25\u00b0C",
+    "seconds": 3.1346142000038526,
+    "tokens": 64
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Write a poem.",
+    "answer": "In twilight's hush,\nWhere shadows dance and light,\nI find my way,\nThrough the quiet streets,\nOf the city's heart,\nWhere dreams unfold,\nAnd hearts are made,\nOf love and laughter,\nIn the quiet streets,\nOf the city's heart,\nWhere",
+    "seconds": 3.1225420999980997,
+    "tokens": 64
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Latest election results?",
+    "answer": "The latest election results are as follows:\n\n- State: New York\n- City: Albany\n- Election: 2020 Presidential Election\n- Party: Democratic\n- Candidate: Hillary Clinton\n- Party affiliation: Democratic\n- Candidate's name: Hillary Clinton\n- Candidate's name",
+    "seconds": 3.1530710000006366,
+    "tokens": 64
+  }
+]

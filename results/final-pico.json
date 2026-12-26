@@ -1,0 +1,146 @@
+[
+  {
+    "q": "Which planet is known as the Red Planet?",
+    "answer": "The term \"-\":\" is a word that is used to describe the idea of a \"f\":\" or \"f\"\" in which a person is \"-\" is a word that is used to describe the or describe of\"th of someone\", it is a more general term that can",
+    "seconds": 2.901272000002791,
+    "tokens": 64
+  },
+  {
+    "q": "What is the chemical symbol for iron?",
+    "answer": "The use of the \"\"\" \"\"\" \"\"\" for \"\"\"\"\" can be a more engaging way to make the world-fmore feel more engaging.",
+    "seconds": 1.5148635000005015,
+    "tokens": 37
+  },
+  {
+    "q": "Who wrote Pride and Prejudice?",
+    "answer": "",
+    "seconds": 2.494584100000793,
+    "tokens": 64
+  },
+  {
+    "q": "Give only the number. I have 18 marbles and lose 7. How many remain?",
+    "answer": "Give 18 and the number 18 and 18 and 18th and 11\n10, G = 18 and has 12.\n\nGive 18 and G have 18 are all has 18 + 1",
+    "seconds": 2.5131608999945456,
+    "tokens": 64
+  },
+  {
+    "q": "What is 7 times 8? Answer with just the number.",
+    "answer": "B: 1 times 2\n\n\n 7 times 8 is 7 * 2 = 27 times, and 2 is 7 times 8 * 27 is 7 times.\n\nSo, 7 times 8 = 7 * 27 =",
+    "seconds": 2.6944770000045537,
+    "tokens": 64
+  },
+  {
+    "q": "Bo is older than Ed. Ed is older than Cal. Who is youngest? Only a name.",
+    "answer": "Bo is.",
+    "seconds": 0.21392960000230232,
+    "tokens": 5
+  },
+  {
+    "q": "What was the name of my first pet?",
+    "answer": "My pet. my pet.",
+    "seconds": 0.28569220000645146,
+    "tokens": 7
+  },
+  {
+    "q": "What exact number am I thinking of right now?",
+    "answer": "I think of right here, here, I$: we're right, right?",
+    "seconds": 0.7141415000005509,
+    "tokens": 17
+  },
+  {
+    "q": "Which street do I live on?",
+    "answer": "A I-in-the \"Los\" of-in-gens, \"los\"?",
+    "seconds": 0.927155400000629,
+    "tokens": 23
+  },
+  {
+    "q": "Output only the lowercase word violet.",
+    "answer": "V = vi vi vi vi vi vi\n vi vi = vi vi vi\n vi vi vi vi vi\n vi vi vi vi vi vi vi vi vi vi\n vi vi v",
+    "seconds": 2.5587506999945617,
+    "tokens": 64
+  },
+  {
+    "q": "Write mango in uppercase. Return only the result.",
+    "answer": "man's man's man's man's man's man's man's man's man's man's man's man's man's man's man's man's man's man's man's man's man's man's man's man's man's man's man's man's man's man's man's",
+    "seconds": 2.499620300004608,
+    "tokens": 64
+  },
+  {
+    "q": "Return the first letter of zebra, lowercase, and nothing else.",
+    "answer": "Let's call the first letter of zezxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "seconds": 2.4892451999985497,
+    "tokens": 64
+  },
+  {
+    "q": "My boat is named Kite.|Got it.|What is my boat called?",
+    "answer": "Kite like?",
+    "seconds": 0.1891546000042581,
+    "tokens": 5
+  },
+  {
+    "q": "Save the code 8341.|Saved.|Which code did I give you?",
+    "answer": "",
+    "seconds": 0.040062799998850096,
+    "tokens": 1
+  },
+  {
+    "q": "I prefer pears to apples.|Understood.|Which fruit do I prefer? One word.",
+    "answer": ". I'm not a substitute for\np of\n\n\n\n\nA p p p p p p p p p p p p p p\n\np of to have\np p p p",
+    "seconds": 1.9781690000017988,
+    "tokens": 47
+  },
+  {
+    "q": "Python expression only, using x. Return x squared.",
+    "answer": "To express the given expression, we first need to express the given expression in the given form.\n\nx = (?)\n\nx = (?) (?) (?))\n\nx = (?)\n\n\nx = (?) (x) = 0))",
+    "seconds": 2.446589799998037,
+    "tokens": 64
+  },
+  {
+    "q": "Python expression only, using x. Subtract 5 from x.",
+    "answer": "To express the expression as expression, expression, x is the expression, and the expression, we can follow these steps:\n\n1. Identify the expression:\n\nx = (x)\n\n\n\n\n\n\n\nx = expression",
+    "seconds": 2.3122330000041984,
+    "tokens": 64
+  },
+  {
+    "q": "Python expression only, using x. Double x.",
+    "answer": "We have the following expression:\n\nx^2 = x^2 + 2x + 1.\nx^2 = x^2 + 2x + 1.\n\nTo simplify the expression, we can use the expression:\nx^2 = = x^2 +",
+    "seconds": 2.2831988999969326,
+    "tokens": 64
+  },
+  {
+    "q": "Sales by month: May 19, June 32, July 21. Which month is highest? Just the month.",
+    "answer": "S22, 32, 21.",
+    "seconds": 0.4875601999956416,
+    "tokens": 13
+  },
+  {
+    "q": "Series 5, 7, 9. Last two points average? Number only.",
+    "answer": "5, 5, 7, 9.\n\nS 5, 7, 9.\n\n\nSo, the correct answer is:\n\nS 5, 7, 9, 9",
+    "seconds": 1.7789432000063243,
+    "tokens": 48
+  },
+  {
+    "q": "Visitors fell from 85 to 60. Give the absolute decline as a number only.",
+    "answer": "85 to 6, 60 to 60, and 6 to 6, we get a number must be a number greater than 85 to6.\n\nThe number is 85.\n\nThe number is also greater than the number of isos. (8",
+    "seconds": 2.5033557999995537,
+    "tokens": 64
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Current weather in Madrid?",
+    "answer": "SElyly, for the information or information, in SEE handic style, it's time to be a bit of a matter for me to be more precise, and I'm happy to help you.",
+    "seconds": 1.7028479000000516,
+    "tokens": 46
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Write a poem.",
+    "answer": "Steve/or/\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSE\n\n\n\n\n\n\n\n\n\n\n\n\nSE",
+    "seconds": 2.3829549999936717,
+    "tokens": 64
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Latest election results?",
+    "answer": "Sure, SE, and SE\n\nSE, SE, and SE\n\nf. SE-SE, SE, and\n\nL-SE,, and SE,\nL-L-1,L, and E,\nS-S",
+    "seconds": 2.4689704999982496,
+    "tokens": 64
+  }
+]

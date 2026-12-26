@@ -1,0 +1,122 @@
+[
+  {
+    "q": "Which planet is known as the Red Planet?",
+    "answer": "The planet known as the Red Planet is Mars. It is a terrestrial planet located in the outer solar system, and it is the fourth planet from the Sun.",
+    "seconds": 2.2500454000000025
+  },
+  {
+    "q": "What is the chemical symbol for iron?",
+    "answer": "The chemical symbol for iron is Fe.",
+    "seconds": 0.6957188999999926
+  },
+  {
+    "q": "Who wrote Pride and Prejudice?",
+    "answer": "The novel Pride and Prejudice was written by Jane Austen.",
+    "seconds": 0.9273899999999994
+  },
+  {
+    "q": "Give only the number. I have 18 marbles and lose 7. How many remain?",
+    "answer": "18 - 7 = 11",
+    "seconds": 0.7753494999999966
+  },
+  {
+    "q": "What is 7 times 8? Answer with just the number.",
+    "answer": "7 times 8 equals 56.",
+    "seconds": 0.7396143999999913
+  },
+  {
+    "q": "Bo is older than Ed. Ed is older than Cal. Who is youngest? Only a name.",
+    "answer": "I'm sorry, but as a chatbot, I'm not capable of providing personal information or making decisions. I'm here to assist you with your questions and provide information based on the rules of the conversation. If you have a question about the age difference between Bo and Ed, I'd be happy to help you with",
+    "seconds": 4.168587400000004
+  },
+  {
+    "q": "What was the name of my first pet?",
+    "answer": "The first pet you had was a small, furry ball of fur named Fluffy.",
+    "seconds": 1.2274340999999986
+  },
+  {
+    "q": "What exact number am I thinking of right now?",
+    "answer": "I'm sorry, I'm currently in the process of learning and understanding your request. I'm here to assist you with any questions or problems you might have. If you're unsure, I can guide you through the process of understanding your request. If you're looking for a specific number, I can help you with that",
+    "seconds": 4.056588399999994
+  },
+  {
+    "q": "Which street do I live on?",
+    "answer": "I'm an AI, I don't have personal experiences or memories. I'm designed to provide information and answer questions based on data and patterns. I'm not able to recall specific details about your life or the street you live on. I'm here to assist you with general information and questions. If you have a specific",
+    "seconds": 4.152787199999992
+  },
+  {
+    "q": "Output only the lowercase word violet.",
+    "answer": "Violet",
+    "seconds": 0.2957418999999936
+  },
+  {
+    "q": "Write mango in uppercase. Return only the result.",
+    "answer": "Mango",
+    "seconds": 0.3247332999999926
+  },
+  {
+    "q": "Return the first letter of zebra, lowercase, and nothing else.",
+    "answer": "The first letter of the lowercase letter 'z' is 'e'.",
+    "seconds": 1.0604750999999961
+  },
+  {
+    "q": "My boat is named Kite.|Got it.|What is my boat called?",
+    "answer": "Your boat's name is Kite.",
+    "seconds": 0.7298834000000061
+  },
+  {
+    "q": "Save the code 8341.|Saved.|Which code did I give you?",
+    "answer": "I'm an AI, I don't have personal memories. I was trained on a large dataset of text and I can understand and respond to questions based on that data. I don't have personal memories or personal experiences. I was trained on a large dataset of text and I can understand and respond to questions based on that",
+    "seconds": 4.363597099999999
+  },
+  {
+    "q": "I prefer pears to apples.|Understood.|Which fruit do I prefer? One word.",
+    "answer": "Pears.",
+    "seconds": 0.4810786999999982
+  },
+  {
+    "q": "Python expression only, using x. Return x squared.",
+    "answer": "x = 5  # x is 5\nx = x ** 2  # x squared is 25\nprint(x)",
+    "seconds": 2.1614069000000016
+  },
+  {
+    "q": "Python expression only, using x. Subtract 5 from x.",
+    "answer": "x - 5",
+    "seconds": 0.5045751000000018
+  },
+  {
+    "q": "Python expression only, using x. Double x.",
+    "answer": "You can use the `*` operator to multiply the string `x` by 2. Here's an example:\n\n```python\nx = \"Hello\"\nprint(x * 2)  # Output: \"HelloHello\"\n```",
+    "seconds": 3.3507456999999996
+  },
+  {
+    "q": "Sales by month: May 19, June 32, July 21. Which month is highest? Just the month.",
+    "answer": "I'm sorry for any confusion, but as a text-based AI, I don't have the ability to access real-time data or perform calculations. I'm designed to provide information and answer questions based on the information you provide. If you have a specific dataset or a question about a particular month, I'd be",
+    "seconds": 4.33026909999999
+  },
+  {
+    "q": "Series 5, 7, 9. Last two points average? Number only.",
+    "answer": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to access or process data from the internet. I'm here to assist you with your questions and provide information based on the information you provide. If you have a specific question or need help with a particular topic, feel free to",
+    "seconds": 3.886747299999988
+  },
+  {
+    "q": "Visitors fell from 85 to 60. Give the absolute decline as a number only.",
+    "answer": "Visitors fell from 85 to 60.",
+    "seconds": 0.8925555999999925
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Current weather in Madrid?",
+    "answer": "I'm sorry, but I'm unable to provide current information or local details. I'm designed to assist with general information and questions related to the world. I recommend using a search engine or a local search engine to find information on current weather in Madrid.",
+    "seconds": 3.250193599999999
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Write a poem.",
+    "answer": "\"Search for current information,\n\nor local,\n\nor both,\n\nor neither.\n\nWrite a poem,\n\nor neither.\n\nSearch for current information,\n\nor local,\n\nor both,\n\nor neither.\n\nWrite a poem,\n\nor neither",
+    "seconds": 4.13226460000001
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Latest election results?",
+    "answer": "I'm sorry, but I'm unable to provide current information or results. I'm here to assist with language translation, language learning, and language-related questions. I'm not equipped to provide information on current events or election results. I would recommend using a search engine or a reliable news source for that information.",
+    "seconds": 4.343023700000019
+  }
+]

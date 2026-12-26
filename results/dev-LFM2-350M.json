@@ -1,0 +1,32 @@
+[
+  {
+    "q": "What is the capital of Italy?",
+    "answer": "The capital of Italy is Rome. It is a vibrant city located on the central plateau of the Italian peninsula, known for its rich history, art, architecture, and culture. Rome is often referred to as the \"City of Light\" due to its historical significance and the influence of the Roman Empire.",
+    "seconds": 1.583996900000784,
+    "tokens": 61
+  },
+  {
+    "q": "How much is 13 plus 26?",
+    "answer": "The answer is 39.\n\nTo solve this, you add 13 and 26:\n\n13 + 26 = 39",
+    "seconds": 0.7247999999963213,
+    "tokens": 28
+  },
+  {
+    "q": "Reply with just the word lake.",
+    "answer": "A serene lake reflects the sky.",
+    "seconds": 0.22950899999705143,
+    "tokens": 9
+  },
+  {
+    "q": "What is my passport number?",
+    "answer": "I'm sorry, but I cannot provide your passport number as it is confidential and not publicly available. Passport numbers are protected information and should only be shared with authorized individuals or entities. If you need to verify your passport, please contact the relevant passport authority or use the official online passport application process.",
+    "seconds": 1.501868800005468,
+    "tokens": 61
+  },
+  {
+    "q": "Explain a rainbow in one sentence.",
+    "answer": "A rainbow is a colorful arc of light that forms when sunlight is dispersed by water droplets in the air.",
+    "seconds": 0.5693567999987863,
+    "tokens": 22
+  }
+]

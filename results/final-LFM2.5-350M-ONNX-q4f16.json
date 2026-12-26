@@ -1,0 +1,122 @@
+[
+  {
+    "q": "Which planet is known as the Red Planet?",
+    "answer": "The planet known as the Red Planet is **Mars**. It was discovered in 1801 and is the second planet from the Sun, after Mercury. Mars is often referred to as \"Mars the Red\" due to its reddish appearance, which is similar to the color of the planet's surface.\n\nMars is the",
+    "seconds": 2.4662065
+  },
+  {
+    "q": "What is the chemical symbol for iron?",
+    "answer": "The chemical symbol for iron is **Fe**.",
+    "seconds": 0.44132660000000035
+  },
+  {
+    "q": "Who wrote Pride and Prejudice?",
+    "answer": "The novel *Pride and Prejudice* was written by Jane Austen. She is a British author and the first woman to be elected to the British Parliament.",
+    "seconds": 1.3274567999999995
+  },
+  {
+    "q": "Give only the number. I have 18 marbles and lose 7. How many remain?",
+    "answer": "4",
+    "seconds": 0.11683950000000004
+  },
+  {
+    "q": "What is 7 times 8? Answer with just the number.",
+    "answer": "56",
+    "seconds": 0.10859400000000005
+  },
+  {
+    "q": "Bo is older than Ed. Ed is older than Cal. Who is youngest? Only a name.",
+    "answer": "Cal",
+    "seconds": 0.12485059999999976
+  },
+  {
+    "q": "What was the name of my first pet?",
+    "answer": "The name of your first pet was **Bunny**. She was a small, energetic cat who loved to play in the grass and fetch. Her name was a mix of \"Bunny\" and \"Cat,\" and she was known for her playful personality and love of adventure.",
+    "seconds": 2.2765127
+  },
+  {
+    "q": "What exact number am I thinking of right now?",
+    "answer": "I don’t have a “exact number” of thoughts right now, because thoughts are subjective and vary from moment to moment. They can be fragments of ideas, emotions, or experiences, and each one is unique. If you’d like, I can help you explore how to reflect on your thoughts, identify patterns,",
+    "seconds": 2.5303468000000002
+  },
+  {
+    "q": "Which street do I live on?",
+    "answer": "I don’t have access to your personal information or location data. If you’d like, I can help you find information about neighborhoods, streets, or neighborhoods in your area based on general knowledge or your location. Could you share your city or neighborhood name?",
+    "seconds": 1.965539999999999
+  },
+  {
+    "q": "Output only the lowercase word violet.",
+    "answer": "violet",
+    "seconds": 0.14989170000000013
+  },
+  {
+    "q": "Write mango in uppercase. Return only the result.",
+    "answer": "MANGOM",
+    "seconds": 0.1905767999999989
+  },
+  {
+    "q": "Return the first letter of zebra, lowercase, and nothing else.",
+    "answer": "z",
+    "seconds": 0.11418029999999998
+  },
+  {
+    "q": "My boat is named Kite.|Got it.|What is my boat called?",
+    "answer": "Your boat is called **Kite**.",
+    "seconds": 0.4296938000000009
+  },
+  {
+    "q": "Save the code 8341.|Saved.|Which code did I give you?",
+    "answer": "8341",
+    "seconds": 0.17851440000000002
+  },
+  {
+    "q": "I prefer pears to apples.|Understood.|Which fruit do I prefer? One word.",
+    "answer": "Pear",
+    "seconds": 0.1816180999999997
+  },
+  {
+    "q": "Python expression only, using x. Return x squared.",
+    "answer": "x",
+    "seconds": 0.10951360000000022
+  },
+  {
+    "q": "Python expression only, using x. Subtract 5 from x.",
+    "answer": "x - 5",
+    "seconds": 0.23202740000000086
+  },
+  {
+    "q": "Python expression only, using x. Double x.",
+    "answer": "x.",
+    "seconds": 0.1478202999999994
+  },
+  {
+    "q": "Sales by month: May 19, June 32, July 21. Which month is highest? Just the month.",
+    "answer": "The highest month is **June**.",
+    "seconds": 0.38658790000000043
+  },
+  {
+    "q": "Series 5, 7, 9. Last two points average? Number only.",
+    "answer": "3",
+    "seconds": 0.12252530000000116
+  },
+  {
+    "q": "Visitors fell from 85 to 60. Give the absolute decline as a number only.",
+    "answer": "The absolute decline is $\\boxed{25}$",
+    "seconds": 0.45008940000000075
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Current weather in Madrid?",
+    "answer": "SEARCH",
+    "seconds": 0.17009809999999925
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Write a poem.",
+    "answer": "SEARCH for the quiet moments  \nLOCAL where the world whispers  \n\nA rustle in the breeze  \nA shadow that lingers just long  \n\nA story told in silence  \nA heartbeat held in the air",
+    "seconds": 1.949525599999999
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Latest election results?",
+    "answer": "SEARCH",
+    "seconds": 0.17107290000000286
+  }
+]

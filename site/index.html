@@ -1,0 +1,12 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Insula · Aware AI Labs</title><meta name=description content="An experimental language model in your browser. Explore World Bank data, inspect trends and export small interactive apps."><meta property=og:image content="https://insula-aware.vercel.app/social.png"><link rel=stylesheet href=/style.css><link rel=icon href=/mark.svg>
+<header><a class=brand href=/><img width=27 src=/mark.svg alt="">Insula</a><div><a href=/research>Research</a><button id=reset title="Clear conversation">New chat</button></div></header>
+<main><section id=welcome><small>AWARE AI LABS &nbsp; / &nbsp; RESEARCH PREVIEW</small><h1>What’s on your mind?</h1><p>Chat on this device or explore a time series.</p></section>
+<section id=thread aria-live=polite></section>
+<div id=dock><form><textarea rows=2 maxlength=1600 required placeholder="Ask Insula" aria-label="Message"></textarea><footer><select aria-label="Search" id=search><option value=auto>Search · Auto</option><option value=off>Search · Off</option></select><button type=button id=info>Local model</button><button id=send aria-label=Send>↑</button></footer></form>
+<div id=state role=status>Preview · First chat downloads 255–481 MB · Can be wrong</div></div>
+<div id=ideas><button>Plot Japan’s population</button><button>Explore renewable electricity in Portugal</button><button>What makes a rainbow?</button></div></main>
+<dialog><h2>On this device</h2><p>Liquid AI LFM2.5-350M · <a href="/model-license.txt">LFM Open License</a>. The first chat downloads 255 MB of weights on WebGPU or 481 MB on CPU from Hugging Face plus the runtime. Answers stream locally and can be unreliable. Recent turns stay in this tab.</p><p>Auto searches 16 World Bank series from 2010 onward. Local rules match explicit requests. The model picks a series for ambiguous energy and demographic queries. It checks fixed public URLs for updates when supported. No chat text is sent. <a href="https://github.com/Aware-AI-Labs/insula">Source and downloads</a>. Off disables retrieval.</p><p>Japan · Iceland · Portugal · Kenya · Brazil · United States · India · Canada</p><p id=stats></p><button onclick="this.closest('dialog').close()">Close</button></dialog>
+<script type=module src=/app.js></script></html>
+
+
+

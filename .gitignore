@@ -1,0 +1,15 @@
+models/
+checkpoints/
+node_modules/
+public/
+.venv*/
+__pycache__/
+*.log
+*.pid
+queue.lock
+eval/
+*.tmp
+.env*
+.vercel/
+MORNING.md
+dist/

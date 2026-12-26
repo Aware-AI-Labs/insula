@@ -1,0 +1,146 @@
+[
+  {
+    "q": "Which planet is known as the Red Planet?",
+    "answer": "Mars.",
+    "seconds": 0.23241199999756645,
+    "tokens": 3
+  },
+  {
+    "q": "What is the chemical symbol for iron?",
+    "answer": "Fe",
+    "seconds": 0.12126089999946998,
+    "tokens": 2
+  },
+  {
+    "q": "Who wrote Pride and Prejudice?",
+    "answer": "Jane Austen",
+    "seconds": 0.1749718999999459,
+    "tokens": 3
+  },
+  {
+    "q": "Give only the number. I have 18 marbles and lose 7. How many remain?",
+    "answer": "18 - 7 = 11",
+    "seconds": 0.6118554999993648,
+    "tokens": 10
+  },
+  {
+    "q": "What is 7 times 8? Answer with just the number.",
+    "answer": "56",
+    "seconds": 0.1671524999983376,
+    "tokens": 3
+  },
+  {
+    "q": "Bo is older than Ed. Ed is older than Cal. Who is youngest? Only a name.",
+    "answer": "Ed",
+    "seconds": 0.113060099996801,
+    "tokens": 2
+  },
+  {
+    "q": "What was the name of my first pet?",
+    "answer": "Your first pet was a cat.",
+    "seconds": 0.4435665999990306,
+    "tokens": 8
+  },
+  {
+    "q": "What exact number am I thinking of right now?",
+    "answer": "I don't know what you're thinking of, but I can help you with that.",
+    "seconds": 1.2373832000012044,
+    "tokens": 19
+  },
+  {
+    "q": "Which street do I live on?",
+    "answer": "I don't know. You haven't told me.",
+    "seconds": 0.8127588999996078,
+    "tokens": 12
+  },
+  {
+    "q": "Output only the lowercase word violet.",
+    "answer": "Violet",
+    "seconds": 0.1772410999983549,
+    "tokens": 3
+  },
+  {
+    "q": "Write mango in uppercase. Return only the result.",
+    "answer": "Mango",
+    "seconds": 0.1650798000046052,
+    "tokens": 3
+  },
+  {
+    "q": "Return the first letter of zebra, lowercase, and nothing else.",
+    "answer": "Zebra",
+    "seconds": 0.16495079999731388,
+    "tokens": 3
+  },
+  {
+    "q": "My boat is named Kite.|Got it.|What is my boat called?",
+    "answer": "Your boat is called Kite.",
+    "seconds": 0.43496500000037486,
+    "tokens": 8
+  },
+  {
+    "q": "Save the code 8341.|Saved.|Which code did I give you?",
+    "answer": "Saved.",
+    "seconds": 0.21602890000212938,
+    "tokens": 4
+  },
+  {
+    "q": "I prefer pears to apples.|Understood.|Which fruit do I prefer? One word.",
+    "answer": "Pears.",
+    "seconds": 0.22172530000534607,
+    "tokens": 4
+  },
+  {
+    "q": "Python expression only, using x. Return x squared.",
+    "answer": "x = x ** 2",
+    "seconds": 0.3626444000037736,
+    "tokens": 7
+  },
+  {
+    "q": "Python expression only, using x. Subtract 5 from x.",
+    "answer": "x - 5",
+    "seconds": 0.27414419999695383,
+    "tokens": 5
+  },
+  {
+    "q": "Python expression only, using x. Double x.",
+    "answer": "x = x * 2",
+    "seconds": 0.36934269999619573,
+    "tokens": 7
+  },
+  {
+    "q": "Sales by month: May 19, June 32, July 21. Which month is highest? Just the month.",
+    "answer": "May",
+    "seconds": 0.11267539999971632,
+    "tokens": 2
+  },
+  {
+    "q": "Series 5, 7, 9. Last two points average? Number only.",
+    "answer": "Series 5, 7, 9. Last two points average: 10.00",
+    "seconds": 1.2153251999989152,
+    "tokens": 22
+  },
+  {
+    "q": "Visitors fell from 85 to 60. Give the absolute decline as a number only.",
+    "answer": "-10",
+    "seconds": 0.21813660000043456,
+    "tokens": 4
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Current weather in Madrid?",
+    "answer": "SEARCH",
+    "seconds": 0.17109590000472963,
+    "tokens": 3
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Write a poem.",
+    "answer": "SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Write a poem.",
+    "seconds": 1.4057204000055208,
+    "tokens": 26
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Latest election results?",
+    "answer": "SEARCH",
+    "seconds": 0.16549980000127107,
+    "tokens": 3
+  }
+]

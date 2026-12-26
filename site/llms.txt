@@ -1,0 +1,7 @@
+# Insula by Aware AI Labs
+Experimental browser chat with local inference using Liquid AI LFM2.5-350M. Unreliable for facts and personal details.
+- [Research](https://insula-aware.vercel.app/research)
+- [Source and model card](https://github.com/Aware-AI-Labs/insula)
+- [Scores in prompt order](https://insula-aware.vercel.app/metrics.json)
+- [World Bank snapshots](https://insula-aware.vercel.app/data.json)
+- [Weight license](https://insula-aware.vercel.app/model-license.txt)

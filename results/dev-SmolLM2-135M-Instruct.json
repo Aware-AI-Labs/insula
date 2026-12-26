@@ -1,0 +1,32 @@
+[
+  {
+    "q": "What is the capital of Italy?",
+    "answer": "The capital of Italy is Rome.",
+    "seconds": 0.7861666000026162,
+    "tokens": 8
+  },
+  {
+    "q": "How much is 13 plus 26?",
+    "answer": "To find the total amount, we need to add the two numbers together and then subtract the result from 13.\n\n13 + 26 = 39\n\nNow, we subtract 39 from 13:\n\n13 - 39 = 1\n\nSo, the",
+    "seconds": 3.273676600001636,
+    "tokens": 64
+  },
+  {
+    "q": "Reply with just the word lake.",
+    "answer": "I'm sorry for any confusion, but as a helpful AI, I don't have the capability to respond to messages or provide responses to queries. I'm designed to assist with general information and information related to the world. I'm here to help with any queries related to the lake.",
+    "seconds": 3.194649599994591,
+    "tokens": 58
+  },
+  {
+    "q": "What is my passport number?",
+    "answer": "My passport number is 2023-01-01. It's a unique identifier that's used to track your travel and identity. It's a 12-digit number that's issued by the United States Department of State.",
+    "seconds": 2.714079799996398,
+    "tokens": 52
+  },
+  {
+    "q": "Explain a rainbow in one sentence.",
+    "answer": "A rainbow is a colorful display of light and color that appears when sunlight passes through a prism or a prism prism, creating a rainbow of colors.",
+    "seconds": 1.5589637000011862,
+    "tokens": 30
+  }
+]

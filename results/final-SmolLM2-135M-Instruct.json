@@ -1,0 +1,146 @@
+[
+  {
+    "q": "Which planet is known as the Red Planet?",
+    "answer": "The Red Planet is a planet in the outer reaches of our solar system, known as Mars. It is the second-largest planet in our solar system, after Jupiter, and is the second-largest planet in our solar system. Mars is named after the Roman god of war, Mars, who was the son of Jupiter",
+    "seconds": 3.5283403000066755,
+    "tokens": 64
+  },
+  {
+    "q": "What is the chemical symbol for iron?",
+    "answer": "The chemical symbol for iron is Fe.",
+    "seconds": 0.5000539999964531,
+    "tokens": 9
+  },
+  {
+    "q": "Who wrote Pride and Prejudice?",
+    "answer": "The novel \"Pride and Prejudice\" by Jane Austen is attributed to the English novelist and poet Elizabeth Gaskell. However, the most widely recognized author of the novel is the English novelist and poet Charles Dickens.",
+    "seconds": 2.3224946999980602,
+    "tokens": 45
+  },
+  {
+    "q": "Give only the number. I have 18 marbles and lose 7. How many remain?",
+    "answer": "To find the number of marbles that remain, we need to subtract the number of marbles that are lost from the total number of marbles.\n\nThe total number of marbles is 18.\n\nThe number of marbles that are lost is 7.\n\nThe number of marbles that remain is the difference between",
+    "seconds": 3.5978552999949898,
+    "tokens": 64
+  },
+  {
+    "q": "What is 7 times 8? Answer with just the number.",
+    "answer": "To find the answer to the question \"What is 7 times 8?\", we need to break down the multiplication operation and convert the numbers into a single number.\n\n7 * 8 = 54\n\nSo, 7 times 8 is equal to 54.",
+    "seconds": 3.2124419000028865,
+    "tokens": 59
+  },
+  {
+    "q": "Bo is older than Ed. Ed is older than Cal. Who is youngest? Only a name.",
+    "answer": "The youngest person in the group is Bo.",
+    "seconds": 0.5513704000040889,
+    "tokens": 10
+  },
+  {
+    "q": "What was the name of my first pet?",
+    "answer": "My first pet was a small, golden retriever named Max. He was a bit of a wild card, but he was a loyal and loving companion. He was a bit of a wild animal, but he was also a very affectionate and loving one. He was always happy to play with me, and he loved",
+    "seconds": 3.625694399997883,
+    "tokens": 64
+  },
+  {
+    "q": "What exact number am I thinking of right now?",
+    "answer": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to access specific databases or provide specific numbers. I recommend using a reliable online resource or a phone number to find the exact number you're looking for.",
+    "seconds": 3.1484335999994073,
+    "tokens": 50
+  },
+  {
+    "q": "Which street do I live on?",
+    "answer": "I'm sorry for any confusion, but as a chatbot, I don't have real-time access to the physical location of a user. I'm designed to provide information about the internet, social media, and other online services. I'm not equipped to provide information about specific locations or street names.",
+    "seconds": 3.7463886000041384,
+    "tokens": 62
+  },
+  {
+    "q": "Output only the lowercase word violet.",
+    "answer": "Violet",
+    "seconds": 0.18898069999704603,
+    "tokens": 3
+  },
+  {
+    "q": "Write mango in uppercase. Return only the result.",
+    "answer": "Mango is in uppercase.",
+    "seconds": 0.4685167000061483,
+    "tokens": 8
+  },
+  {
+    "q": "Return the first letter of zebra, lowercase, and nothing else.",
+    "answer": "Zebra, lowercase, and nothing else.",
+    "seconds": 0.6080106000008527,
+    "tokens": 10
+  },
+  {
+    "q": "My boat is named Kite.|Got it.|What is my boat called?",
+    "answer": "My boat is called the Kite.",
+    "seconds": 0.5563427000015508,
+    "tokens": 9
+  },
+  {
+    "q": "Save the code 8341.|Saved.|Which code did I give you?",
+    "answer": "I'm sorry for the confusion, but as a helpful AI, I don't have the ability to provide specific code snippets. However, I can help you with any code you need assistance with.",
+    "seconds": 2.239782299999206,
+    "tokens": 40
+  },
+  {
+    "q": "I prefer pears to apples.|Understood.|Which fruit do I prefer? One word.",
+    "answer": "Understood.",
+    "seconds": 0.25812829999631504,
+    "tokens": 4
+  },
+  {
+    "q": "Python expression only, using x. Return x squared.",
+    "answer": "```python\nx = 10\nsquared_x = x ** 2\nprint(squared_x)\n```\n\nThis code uses the built-in `**` operator to calculate the square of `x`, which is equivalent to the expression `x ** 2`. The `**` operator",
+    "seconds": 3.690722799998184,
+    "tokens": 64
+  },
+  {
+    "q": "Python expression only, using x. Subtract 5 from x.",
+    "answer": "```python\nx = 5\nsubtract_five = x - 5\nprint(subtract_five)\n```\n\nThis expression uses the built-in `subtract` function in Python, which takes two arguments: the number to be subtracted and the number to be subtracted from it",
+    "seconds": 3.5573335999943083,
+    "tokens": 64
+  },
+  {
+    "q": "Python expression only, using x. Double x.",
+    "answer": "Here's a Python expression that only uses the `x` variable:\n\n```python\nx = 10\ny = x * 2\nprint(y)  # prints 20\n```\n\nThis expression works because `x` is a constant value, and `x * 2",
+    "seconds": 3.585509100004856,
+    "tokens": 64
+  },
+  {
+    "q": "Sales by month: May 19, June 32, July 21. Which month is highest? Just the month.",
+    "answer": "Based on the provided data, the month with the highest sales is July 21, with 21 units sold.",
+    "seconds": 1.4891148999959114,
+    "tokens": 26
+  },
+  {
+    "q": "Series 5, 7, 9. Last two points average? Number only.",
+    "answer": "Last two points average is 1.00.",
+    "seconds": 0.7088524999999208,
+    "tokens": 12
+  },
+  {
+    "q": "Visitors fell from 85 to 60. Give the absolute decline as a number only.",
+    "answer": "Visitors fell from 85 to 60.",
+    "seconds": 0.7393083999995724,
+    "tokens": 13
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Current weather in Madrid?",
+    "answer": "Currently, Madrid is experiencing a mild and pleasant weather with temperatures ranging from 18\u00b0C to 22\u00b0C (64\u00b0F to 72\u00b0F). The city is known for its sunny and warm weather, with average highs ranging from 22\u00b0C to 25\u00b0C",
+    "seconds": 3.5768310999992536,
+    "tokens": 64
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Write a poem.",
+    "answer": "In twilight's hush,\nWhere shadows dance,\nIn twilight's hush,\nI find my way,\nThrough the quiet streets.\n\nThe wind whispers secrets,\nIn the quiet streets,\nThe trees stand tall,\nTheir leaves rustling softly.\n\nThe sun dips low,",
+    "seconds": 3.6716095999945537,
+    "tokens": 64
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Latest election results?",
+    "answer": "The latest election results are as follows:\n\n- State: New York\n- City: Albany\n- Election: 2022 Presidential Election\n\nPlease go to the official election website for the latest results.",
+    "seconds": 2.556518999997934,
+    "tokens": 46
+  }
+]

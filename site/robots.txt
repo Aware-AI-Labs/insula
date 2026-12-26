@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://insula-aware.vercel.app/sitemap.xml

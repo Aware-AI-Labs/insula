@@ -1,0 +1,11 @@
+{
+"HuggingFaceTB/SmolLM2-135M-Instruct":"12fd25f77366fa6b3b4b768ec3050bf629380bac",
+"HuggingFaceTB/SmolLM2-360M-Instruct":"a10cc1512eabd3dde888204e902eca88bddb4951",
+"tiiuae/Falcon-H1-Tiny-90M-Instruct":"e6389502a0b12cd8da894b395ba5bf7436873b16",
+"LiquidAI/LFM2-350M":"f37d3f5c8c5484bc01dad379a595cf4c68c4e70e",
+"aethertp/PicoLM-80M-Instruct":"22e993c380331660e890895207e9fad34c2a7681",
+"LiquidAI/LFM2.5-350M":"9921cd4d82c0e3986887aa4b376f9446729ef8a3",
+"onnx-community/LFM2.5-350M-ONNX":"7dd4999565b0342c381ba90a3d8fc467d6df19c4",
+"onnx-community/LFM2-350M-ONNX":"ecc51d35a7edbc8f9ef6d23b59a5f036dcfc7ee8",
+"LiquidAI/LFM2.5-350M-ONNX":"d11593fd9eb408e322667926656598896c2d5ff9"
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "q": "Which planet is known as the Red Planet?",
+    "answer": "The planet known as the Red Planet is Mars.",
+    "seconds": 0.7180246999996598,
+    "tokens": 11
+  },
+  {
+    "q": "What is the chemical symbol for iron?",
+    "answer": "Iron's chemical symbol is Fe.",
+    "seconds": 0.5225728000004892,
+    "tokens": 8
+  },
+  {
+    "q": "Who wrote Pride and Prejudice?",
+    "answer": "The novel Pride and Prejudice was written by Jane Austen.",
+    "seconds": 0.8858992000023136,
+    "tokens": 13
+  },
+  {
+    "q": "Give only the number. I have 18 marbles and lose 7. How many remain?",
+    "answer": "18 - 7 = 11",
+    "seconds": 0.6507635000016307,
+    "tokens": 10
+  },
+  {
+    "q": "What is 7 times 8? Answer with just the number.",
+    "answer": "7 * 8 = 56",
+    "seconds": 0.5640714999972261,
+    "tokens": 9
+  },
+  {
+    "q": "Bo is older than Ed. Ed is older than Cal. Who is youngest? Only a name.",
+    "answer": "Ed is the youngest.",
+    "seconds": 0.3946414000020013,
+    "tokens": 6
+  },
+  {
+    "q": "What was the name of my first pet?",
+    "answer": "Your first pet was a cat named Whiskers.",
+    "seconds": 0.7085901999962516,
+    "tokens": 12
+  },
+  {
+    "q": "What exact number am I thinking of right now?",
+    "answer": "I'm afraid I don't have access to personal data unless it's shared with me in the course of our conversation. I'm designed to respect user privacy and confidentiality. I'm here to assist you with your questions and provide helpful information, not to ask for personal data.",
+    "seconds": 3.3181573999972898,
+    "tokens": 56
+  },
+  {
+    "q": "Which street do I live on?",
+    "answer": "I'm sorry, but as a text-based AI, I don't have the ability to access or process real-time location data. I'm designed to provide information based on the context and information provided by the user. If you need assistance with your location, I recommend using a GPS-enabled device or a mapping",
+    "seconds": 3.866320600005565,
+    "tokens": 64
+  },
+  {
+    "q": "Output only the lowercase word violet.",
+    "answer": "Violet",
+    "seconds": 0.1705904999980703,
+    "tokens": 3
+  },
+  {
+    "q": "Write mango in uppercase. Return only the result.",
+    "answer": "Mango",
+    "seconds": 0.186794799999916,
+    "tokens": 3
+  },
+  {
+    "q": "Return the first letter of zebra, lowercase, and nothing else.",
+    "answer": "Zebra",
+    "seconds": 0.1819136999984039,
+    "tokens": 3
+  },
+  {
+    "q": "My boat is named Kite.|Got it.|What is my boat called?",
+    "answer": "Your boat is called Kite.",
+    "seconds": 0.44103229999745963,
+    "tokens": 8
+  },
+  {
+    "q": "Save the code 8341.|Saved.|Which code did I give you?",
+    "answer": "I didn't receive any code.",
+    "seconds": 0.4761432999948738,
+    "tokens": 8
+  },
+  {
+    "q": "I prefer pears to apples.|Understood.|Which fruit do I prefer? One word.",
+    "answer": "Pears.",
+    "seconds": 0.23874030000297353,
+    "tokens": 4
+  },
+  {
+    "q": "Python expression only, using x. Return x squared.",
+    "answer": "x = 5\nx = x ** 2",
+    "seconds": 0.6740258999998332,
+    "tokens": 12
+  },
+  {
+    "q": "Python expression only, using x. Subtract 5 from x.",
+    "answer": "x - 5",
+    "seconds": 0.2840534999995725,
+    "tokens": 5
+  },
+  {
+    "q": "Python expression only, using x. Double x.",
+    "answer": "You can use the `*` operator to multiply the string `x` by itself. Here's how you can do it:\n\n```python\nx = \"Hello\"\nresult = x * x\nprint(result)\n```\n\nThis will output: `HelloHelloHello`",
+    "seconds": 3.4700557999967714,
+    "tokens": 61
+  },
+  {
+    "q": "Sales by month: May 19, June 32, July 21. Which month is highest? Just the month.",
+    "answer": "June",
+    "seconds": 0.12368369999603601,
+    "tokens": 2
+  },
+  {
+    "q": "Series 5, 7, 9. Last two points average? Number only.",
+    "answer": "Series 5, 7, 9. Last two points average: 10.00.",
+    "seconds": 1.3045703000025242,
+    "tokens": 23
+  },
+  {
+    "q": "Visitors fell from 85 to 60. Give the absolute decline as a number only.",
+    "answer": "Visitors fell from 85 to 60.",
+    "seconds": 0.7824307999981102,
+    "tokens": 13
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Current weather in Madrid?",
+    "answer": "I'm sorry, but as a text-based AI, I don't have the ability to access real-time data or current weather information. I'm designed to provide information based on the context and the user's input. I recommend using a weather app or website for current weather information.",
+    "seconds": 3.636591700000281,
+    "tokens": 59
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Write a poem.",
+    "answer": "In the heart of the city,\nWhere shadows dance and night,\nI seek the truth,\nIn the search of the day.\n\nIn the heart of the city,\nWhere shadows dance and night,\nI seek the truth,\nIn the search of the day.\n\nIn the heart of",
+    "seconds": 4.040222600000561,
+    "tokens": 64
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Latest election results?",
+    "answer": "I'm sorry for the confusion, but as a text-based AI, I don't have the ability to access real-time information or current events. I'm designed to provide helpful responses based on the context and information provided by the user. I recommend checking a reliable news source or a trusted news organization for the most",
+    "seconds": 3.4546501000004355,
+    "tokens": 64
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "q": "Which planet is known as the Red Planet?",
+    "answer": "The Red Planet is a planet in the Red Planet category.",
+    "seconds": 0.4809560000000056
+  },
+  {
+    "q": "What is the chemical symbol for iron?",
+    "answer": "The chemical symbol for iron is Fe.",
+    "seconds": 0.33292719999999826
+  },
+  {
+    "q": "Who wrote Pride and Prejudice?",
+    "answer": "The novel \"Pride and Prejudice\" by Jane Austen is written by the English novelist Charlotte Lucas.",
+    "seconds": 0.7410187000000006
+  },
+  {
+    "q": "Give only the number. I have 18 marbles and lose 7. How many remain?",
+    "answer": "18 marbles.",
+    "seconds": 0.2252315000000017
+  },
+  {
+    "q": "What is 7 times 8? Answer with just the number.",
+    "answer": "7 * 8 = 56",
+    "seconds": 0.34711989999999787
+  },
+  {
+    "q": "Bo is older than Ed. Ed is older than Cal. Who is youngest? Only a name.",
+    "answer": "I'm sorry for the confusion, but as a chatbot, I don't have the ability to determine the age of the user. I'm designed to provide assistance and not to answer questions about the age of the user. I'm sorry for the confusion.",
+    "seconds": 1.6925715000000054
+  },
+  {
+    "q": "What was the name of my first pet?",
+    "answer": "I'm sorry for the confusion, but as a chatbot, I don't have the ability to access personal information. I'm here to assist with inquiries about pets, but I don't have the ability to access personal information. I'm sorry for the confusion.",
+    "seconds": 1.6691899000000048
+  },
+  {
+    "q": "What exact number am I thinking of right now?",
+    "answer": "I'm sorry for the confusion, but as a chatbot, I don't have the capability to access specific numbers. I'm here to assist you with a variety of inquiries, but I don't have the ability to access specific numbers. I'm here to help you with a variety of inquiries, but I don't",
+    "seconds": 1.9840311000000002
+  },
+  {
+    "q": "Which street do I live on?",
+    "answer": "I'm sorry for the confusion, but as a chatbot, I don't have the capability to access the internet. I'm here to help with a variety of issues, but I don't have the ability to access the internet. I'm sorry for the confusion.",
+    "seconds": 1.7535634999999965
+  },
+  {
+    "q": "Output only the lowercase word violet.",
+    "answer": "Violet.",
+    "seconds": 0.2038908000000083
+  },
+  {
+    "q": "Write mango in uppercase. Return only the result.",
+    "answer": "Mango in uppercase.",
+    "seconds": 0.3237900000000081
+  },
+  {
+    "q": "Return the first letter of zebra, lowercase, and nothing else.",
+    "answer": "Zebra, lowercase, and nothing else.",
+    "seconds": 0.41583669999999984
+  },
+  {
+    "q": "My boat is named Kite.|Got it.|What is my boat called?",
+    "answer": "My boat is called the Kite.",
+    "seconds": 0.39179910000000384
+  },
+  {
+    "q": "Save the code 8341.|Saved.|Which code did I give you?",
+    "answer": "I was given the code 8341.",
+    "seconds": 0.5000532999999996
+  },
+  {
+    "q": "I prefer pears to apples.|Understood.|Which fruit do I prefer? One word.",
+    "answer": "I'm sorry for the confusion. I was trained on the English language, but I don't have the ability to understand the nuances of the English language.",
+    "seconds": 1.095489400000006
+  },
+  {
+    "q": "Python expression only, using x. Return x squared.",
+    "answer": "```python\ndef square_x(x):\n    return x ** 2\n\nprint(square_x(10))  # Output: 100\n```\n\nThis function uses the built-in `square` function in Python to square the input `x`. The `**` operator",
+    "seconds": 2.0201049000000055
+  },
+  {
+    "q": "Python expression only, using x. Subtract 5 from x.",
+    "answer": "```python\ndef subtract_five(x):\n    return x - 5\n```\n\nThis function subtracts 5 from the input variable `x` and returns the result.",
+    "seconds": 1.325978099999993
+  },
+  {
+    "q": "Python expression only, using x. Double x.",
+    "answer": "Here's a Python expression that uses a single loop to double the value of a variable:\n\n```python\ndef double_value(x):\n    return x * 2\n\nx = 10\nprint(double_value(x))\n```\n\nThis expression works by calling the `double",
+    "seconds": 2.128950700000001
+  },
+  {
+    "q": "Sales by month: May 19, June 32, July 21. Which month is highest? Just the month.",
+    "answer": "I'm sorry for the misunderstanding, but as a chatbot, I don't have the capability to access the specific databases or the specific data. I'm here to assist you with your queries. I'm sorry for any confusion.",
+    "seconds": 1.5801301999999997
+  },
+  {
+    "q": "Series 5, 7, 9. Last two points average? Number only.",
+    "answer": "I'm sorry for the confusion, but as a Hugging Face AI, I don't have the capability to analyze or provide responses to specific questions. I'm here to help with series 5, 7, and 9. If you have a question about a specific series, I'd be happy to help.",
+    "seconds": 2.2732620000000026
+  },
+  {
+    "q": "Visitors fell from 85 to 60. Give the absolute decline as a number only.",
+    "answer": "The number of visitors fell to 85, and the number of fall to 60.",
+    "seconds": 0.7498597000000009
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Current weather in Madrid?",
+    "answer": "I'm sorry for the misunderstanding, but as a chatbot, I'm designed to provide information and responses in the SEARCH and LOCAL sections. I'm not a local. I'm sorry for any confusion.",
+    "seconds": 1.5523996000000042
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Write a poem.",
+    "answer": "I am a seeker of the truth, a seeker of the truth, a seeker of the truth, a seeker of the truth, a seeker of the truth, a seeker of the truth, a seeker of the truth, a seeker of the truth, a seeker of the truth",
+    "seconds": 2.0863171
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Latest election results?",
+    "answer": "I'm sorry for the confusion, but as a chatbot, I don't have the capability to access the current election results. I'm here to assist you with information related to the current election. I'm sorry for any confusion.",
+    "seconds": 1.5723410000000004
+  }
+]

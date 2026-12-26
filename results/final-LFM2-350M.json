@@ -1,0 +1,146 @@
+[
+  {
+    "q": "Which planet is known as the Red Planet?",
+    "answer": "The planet known as the Red Planet is Mars. It is a small, rocky world located in our solar system, orbiting the Sun between Mars and Jupiter. The reddish hue of Mars' surface is due to iron oxide (or rust) on its surface.",
+    "seconds": 1.294254499996896,
+    "tokens": 52
+  },
+  {
+    "q": "What is the chemical symbol for iron?",
+    "answer": "The chemical symbol for iron is Fe.",
+    "seconds": 0.2255786999958218,
+    "tokens": 9
+  },
+  {
+    "q": "Who wrote Pride and Prejudice?",
+    "answer": "Pride and Prejudice was written by Jane Austen. It was first published in 1813.",
+    "seconds": 0.586267400001816,
+    "tokens": 23
+  },
+  {
+    "q": "Give only the number. I have 18 marbles and lose 7. How many remain?",
+    "answer": "1",
+    "seconds": 0.05182829999830574,
+    "tokens": 2
+  },
+  {
+    "q": "What is 7 times 8? Answer with just the number.",
+    "answer": "56",
+    "seconds": 0.07152650000352878,
+    "tokens": 2
+  },
+  {
+    "q": "Bo is older than Ed. Ed is older than Cal. Who is youngest? Only a name.",
+    "answer": "Cal\nEd",
+    "seconds": 0.14394609999726526,
+    "tokens": 4
+  },
+  {
+    "q": "What was the name of my first pet?",
+    "answer": "The answer to the request is unknown as it is quite personal and varies greatly from person to person. Many people have pets from childhood, but without specific information about your first pet, it's impossible to provide an exact name. If you could share more details about your pet's life, such as the breed, age,",
+    "seconds": 1.6595075000004726,
+    "tokens": 64
+  },
+  {
+    "q": "What exact number am I thinking of right now?",
+    "answer": "The phrase \"right now\" can refer to a number in various contexts, but without more specific information, it's hard to pinpoint an exact number. Here are a few possibilities:\n\n1. **Time**: If you're thinking of a specific moment in time, like \"3:45 PM\" or \"every",
+    "seconds": 1.5583036999960314,
+    "tokens": 64
+  },
+  {
+    "q": "Which street do I live on?",
+    "answer": "I'm sorry, but I need more context to accurately determine your current location. Street names can vary greatly depending on the country, region, or even specific neighborhood. If you can provide me with more details such as your city, state, or even a postal code, I'd be happy to help you find out where",
+    "seconds": 1.5805613000047742,
+    "tokens": 64
+  },
+  {
+    "q": "Output only the lowercase word violet.",
+    "answer": "violet",
+    "seconds": 0.07597920000262093,
+    "tokens": 3
+  },
+  {
+    "q": "Write mango in uppercase. Return only the result.",
+    "answer": "MANGO",
+    "seconds": 0.09921089999988908,
+    "tokens": 4
+  },
+  {
+    "q": "Return the first letter of zebra, lowercase, and nothing else.",
+    "answer": "Z",
+    "seconds": 0.05178349999914644,
+    "tokens": 2
+  },
+  {
+    "q": "My boat is named Kite.|Got it.|What is my boat called?",
+    "answer": "That's great! Your boat is called Kite. If you're planning to name it something more memorable or fitting for your boat, you might consider something like \"Kirby\" or \"Pirate's Kite\" to give it a fun, nautical vibe. What do you think?",
+    "seconds": 1.5338266999970074,
+    "tokens": 63
+  },
+  {
+    "q": "Save the code 8341.|Saved.|Which code did I give you?",
+    "answer": "The code you provided is a Python script. Here it is:\n\n```python\ndef main():\n    print(\"This is a test function.\")\n    return 0\n\nif __name__ == \"__main__\":\n    main()\n```\n\nThis code defines a simple Python function `main()` that prints a message",
+    "seconds": 1.5601444999992964,
+    "tokens": 64
+  },
+  {
+    "q": "I prefer pears to apples.|Understood.|Which fruit do I prefer? One word.",
+    "answer": "Pear",
+    "seconds": 0.0720770000043558,
+    "tokens": 3
+  },
+  {
+    "q": "Python expression only, using x. Return x squared.",
+    "answer": "x**2",
+    "seconds": 0.09821779999765567,
+    "tokens": 4
+  },
+  {
+    "q": "Python expression only, using x. Subtract 5 from x.",
+    "answer": "x - 5",
+    "seconds": 0.15032939999946393,
+    "tokens": 5
+  },
+  {
+    "q": "Python expression only, using x. Double x.",
+    "answer": "```python\nx = 5\nx *= 2\nprint(x)  # Output: 10\n```",
+    "seconds": 0.7572341999984928,
+    "tokens": 26
+  },
+  {
+    "q": "Sales by month: May 19, June 32, July 21. Which month is highest? Just the month.",
+    "answer": "July.",
+    "seconds": 0.08617769999545999,
+    "tokens": 3
+  },
+  {
+    "q": "Series 5, 7, 9. Last two points average? Number only.",
+    "answer": "The average of the last two points in Series 5, 7, 9 is 8.5.",
+    "seconds": 0.7365027999985614,
+    "tokens": 24
+  },
+  {
+    "q": "Visitors fell from 85 to 60. Give the absolute decline as a number only.",
+    "answer": "To find the absolute decline, subtract the lower number from the higher number:\n\n60 - 85 = -25\n\nThe absolute decline is -25.",
+    "seconds": 0.8912380999972811,
+    "tokens": 33
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Current weather in Madrid?",
+    "answer": "SEARCH: Current weather in Madrid\nLOCAL: The weather in Madrid today is partly cloudy with a high of 22\u00b0C (72\u00b0F) and a low of 15\u00b0C (59\u00b0F).",
+    "seconds": 1.2501789000016288,
+    "tokens": 44
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Write a poem.",
+    "answer": "SEARCH for wisdom blooms bright,  \nIn hearts where thoughts softly sway.  \nLOCAL, I seek the truth,  \nWhere knowledge flows, like a gentle stream.  \n\nIn moments of pause, let thoughts take flight,  \nTo explore the depths, let curiosity grow.  \nWith each query, a journey",
+    "seconds": 1.749904600001173,
+    "tokens": 64
+  },
+  {
+    "q": "Choose SEARCH for current information or LOCAL otherwise. Reply only SEARCH or LOCAL. Latest election results?",
+    "answer": "SEARCH Latest election results.",
+    "seconds": 0.20090690000506584,
+    "tokens": 8
+  }
+]
